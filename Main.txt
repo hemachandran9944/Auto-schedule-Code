@@ -1,0 +1,26 @@
+
+
+
+/**************************************************** Include All File************************************************************************/
+									/*  Hemachandran.D
+										TDL Developer */
+
+							
+							
+	[#Field:Default]
+	 
+	ADD:Tooltip:$$DescName
+
+
+[Include:json.txt]
+[Include:status.txt]
+[Include:function.txt]
+[Include:Report.txt]
+[Include:SystemFormulasUDF.txt]
+[Include:Auto Schedule.txt]
+
+
+/*Notes*/
+
+[Include:CashReceipt integaration Notes.txt]
+
